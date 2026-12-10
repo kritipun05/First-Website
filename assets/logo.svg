@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" fill="none" role="img" aria-labelledby="krisha-logo-title">
+  <title id="krisha-logo-title">Krisha GYM Logo</title>
+  <defs>
+    <linearGradient id="krishaFlame" x1="12" y1="12" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B2B"/>
+      <stop offset="55%" stop-color="#FF4500"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="krishaSteel" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#272B33"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hexagonal Weight-Plate Crest -->
+  <polygon points="48,6 84,27 84,69 48,90 12,69 12,27" fill="url(#krishaSteel)" stroke="url(#krishaFlame)" stroke-width="3"/>
+  <polygon points="48,14 77,31 77,65 48,82 19,65 19,31" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.2"/>
+
+  <!-- Geometric K + Barbell Monogram -->
+  <!-- Left vertical barbell pillar with weight collars -->
+  <rect x="29" y="25" width="9" height="46" rx="2" fill="#F4F1EA"/>
+  <rect x="26" y="30" width="15" height="4" rx="1.5" fill="url(#krishaFlame)"/>
+  <rect x="26" y="62" width="15" height="4" rx="1.5" fill="url(#krishaFlame)"/>
+
+  <!-- Upper & Lower Dynamic K Wings -->
+  <polygon points="40,47 59,25 70,25 49,49" fill="url(#krishaFlame)"/>
+  <polygon points="44,48 53,42 71,71 59,71" fill="#F4F1EA"/>
+
+  <!-- Wordmark -->
+  <text x="104" y="54" fill="#F4F1EA" font-family="'Barlow Condensed', 'Arial Narrow', Impact, sans-serif" font-weight="800" font-size="42" letter-spacing="4">KRISHA</text>
+  <rect x="106" y="62" width="44" height="4" rx="2" fill="url(#krishaFlame)"/>
+  <text x="158" y="75" fill="#A0A8B8" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="7">GYM</text>
+</svg>
